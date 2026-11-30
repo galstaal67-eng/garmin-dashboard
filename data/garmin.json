@@ -3585,6 +3585,28 @@
    "te_aerobic": 3.2,
    "te_anaerobic": 0.6,
    "te_label": "AEROBIC_BASE"
+  },
+  {
+   "id": 25247275626,
+   "date": "2026-11-30",
+   "start": "2026-11-30 18:19:40",
+   "name": "ROUVY - Lago d'Iseo West | Italy",
+   "type": "virtual_ride",
+   "distance_km": 24.9,
+   "duration_min": 51.6,
+   "avg_hr": 127.0,
+   "max_hr": 143.0,
+   "calories": 394.0,
+   "elev_gain_m": 124.0,
+   "avg_speed_kmh": 28.95,
+   "training_load": 68.0,
+   "avg_power": 133.0,
+   "max_power": 299.0,
+   "norm_power": 145.0,
+   "cadence": 66.0,
+   "te_aerobic": 3.2,
+   "te_anaerobic": 0.1,
+   "te_label": "AEROBIC_BASE"
   }
  ],
  "daily": [
@@ -8036,16 +8058,16 @@
   },
   {
    "date": "2026-11-30",
-   "steps": 179,
+   "steps": 3072,
    "step_goal": 9700,
-   "distance_km": 0.15,
-   "calories_total": 772.0,
-   "calories_active": 1.0,
+   "distance_km": 27.48,
+   "calories_total": 2165.0,
+   "calories_active": 455.0,
    "resting_hr": 55,
-   "intensity_moderate": 0,
+   "intensity_moderate": 34,
    "intensity_vigorous": 0,
-   "floors": 0.0,
-   "avg_stress": 13
+   "floors": 1.0,
+   "avg_stress": 18
   }
  ],
  "body": [
@@ -8060,5 +8082,5 @@
    "bone_kg": null
   }
  ],
- "updated": "2026-11-30T13:27+00:00"
+ "updated": "2026-11-30T21:11+00:00"
 }
