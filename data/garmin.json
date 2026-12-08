@@ -8123,16 +8123,29 @@
   },
   {
    "date": "2026-12-07",
-   "steps": 92,
+   "steps": 4704,
    "step_goal": 3890,
-   "distance_km": 0.08,
-   "calories_total": 760.0,
+   "distance_km": 3.93,
+   "calories_total": 2286.0,
+   "calories_active": 88.0,
+   "resting_hr": 60,
+   "intensity_moderate": 0,
+   "intensity_vigorous": 0,
+   "floors": 10.0,
+   "avg_stress": 23
+  },
+  {
+   "date": "2026-12-08",
+   "steps": 87,
+   "step_goal": 3980,
+   "distance_km": 0.07,
+   "calories_total": 725.0,
    "calories_active": 2.0,
    "resting_hr": null,
    "intensity_moderate": 0,
    "intensity_vigorous": 0,
    "floors": 0.0,
-   "avg_stress": -1
+   "avg_stress": 43
   }
  ],
  "body": [
@@ -8157,5 +8170,5 @@
    "bone_kg": 4.45
   }
  ],
- "updated": "2026-12-07T13:10+00:00"
+ "updated": "2026-12-08T14:15+00:00"
 }
