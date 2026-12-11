@@ -3607,6 +3607,50 @@
    "te_aerobic": 3.2,
    "te_anaerobic": 0.1,
    "te_label": "AEROBIC_BASE"
+  },
+  {
+   "id": 25364241290,
+   "date": "2026-12-11",
+   "start": "2026-12-11 17:40:56",
+   "name": "ROUVY - San Bartolomé to Tijano | Lanzarote",
+   "type": "virtual_ride",
+   "distance_km": 22.4,
+   "duration_min": 49.8,
+   "avg_hr": 126.0,
+   "max_hr": 140.0,
+   "calories": 389.0,
+   "elev_gain_m": 238.0,
+   "avg_speed_kmh": 26.99,
+   "training_load": 68.1,
+   "avg_power": 136.0,
+   "max_power": 414.0,
+   "norm_power": 157.0,
+   "cadence": 64.0,
+   "te_aerobic": 3.2,
+   "te_anaerobic": 0.3,
+   "te_label": "AEROBIC_BASE"
+  },
+  {
+   "id": 25364250272,
+   "date": "2026-12-11",
+   "start": "2026-12-11 17:39:36",
+   "name": "Indoor Cycling",
+   "type": "indoor_cycling",
+   "distance_km": 0.0,
+   "duration_min": 52.0,
+   "avg_hr": 125.0,
+   "max_hr": 140.0,
+   "calories": 481.0,
+   "elev_gain_m": null,
+   "avg_speed_kmh": 0.0,
+   "training_load": 52.6,
+   "avg_power": null,
+   "max_power": null,
+   "norm_power": null,
+   "cadence": null,
+   "te_aerobic": 2.9,
+   "te_anaerobic": 0.2,
+   "te_label": "AEROBIC_BASE"
   }
  ],
  "daily": [
@@ -8162,16 +8206,29 @@
   },
   {
    "date": "2026-12-10",
-   "steps": 50,
+   "steps": 636,
    "step_goal": 3270,
-   "distance_km": 0.04,
-   "calories_total": 788.0,
-   "calories_active": 1.0,
-   "resting_hr": null,
+   "distance_km": 0.53,
+   "calories_total": 2205.0,
+   "calories_active": 7.0,
+   "resting_hr": 60,
    "intensity_moderate": 0,
    "intensity_vigorous": 0,
-   "floors": 0.0,
-   "avg_stress": 41
+   "floors": 2.0,
+   "avg_stress": 20
+  },
+  {
+   "date": "2026-12-11",
+   "steps": 791,
+   "step_goal": 2750,
+   "distance_km": 0.67,
+   "calories_total": 2327.0,
+   "calories_active": 439.0,
+   "resting_hr": 65,
+   "intensity_moderate": 26,
+   "intensity_vigorous": 0,
+   "floors": 5.0,
+   "avg_stress": 56
   }
  ],
  "body": [
@@ -8196,5 +8253,5 @@
    "bone_kg": 4.45
   }
  ],
- "updated": "2026-12-10T18:00+00:00"
+ "updated": "2026-12-11T19:23+00:00"
 }
