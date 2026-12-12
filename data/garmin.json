@@ -3651,6 +3651,28 @@
    "te_aerobic": 2.9,
    "te_anaerobic": 0.2,
    "te_label": "AEROBIC_BASE"
+  },
+  {
+   "id": 25371701658,
+   "date": "2026-12-12",
+   "start": "2026-12-12 12:56:05",
+   "name": "Walking",
+   "type": "walking",
+   "distance_km": 4.47,
+   "duration_min": 63.7,
+   "avg_hr": 93.0,
+   "max_hr": 134.0,
+   "calories": 366.0,
+   "elev_gain_m": 53.0,
+   "avg_speed_kmh": 4.21,
+   "training_load": 36.3,
+   "avg_power": null,
+   "max_power": null,
+   "norm_power": null,
+   "cadence": 68.0,
+   "te_aerobic": 2.5,
+   "te_anaerobic": 0.0,
+   "te_label": "AEROBIC_BASE"
   }
  ],
  "daily": [
@@ -8219,16 +8241,29 @@
   },
   {
    "date": "2026-12-11",
-   "steps": 791,
+   "steps": 2813,
    "step_goal": 2750,
-   "distance_km": 0.67,
-   "calories_total": 2327.0,
-   "calories_active": 439.0,
-   "resting_hr": 65,
+   "distance_km": 2.36,
+   "calories_total": 2694.0,
+   "calories_active": 496.0,
+   "resting_hr": 63,
    "intensity_moderate": 26,
    "intensity_vigorous": 0,
-   "floors": 5.0,
-   "avg_stress": 56
+   "floors": 7.0,
+   "avg_stress": 44
+  },
+  {
+   "date": "2026-12-12",
+   "steps": 7832,
+   "step_goal": 2760,
+   "distance_km": 8.3,
+   "calories_total": 1716.0,
+   "calories_active": 344.0,
+   "resting_hr": 62,
+   "intensity_moderate": 4,
+   "intensity_vigorous": 0,
+   "floors": 27.0,
+   "avg_stress": 23
   }
  ],
  "body": [
@@ -8253,5 +8288,5 @@
    "bone_kg": 4.45
   }
  ],
- "updated": "2026-12-11T19:23+00:00"
+ "updated": "2026-12-12T18:00+00:00"
 }
