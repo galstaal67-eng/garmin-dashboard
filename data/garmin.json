@@ -3717,6 +3717,72 @@
    "te_aerobic": 2.1,
    "te_anaerobic": 0.0,
    "te_label": "RECOVERY"
+  },
+  {
+   "id": 25434813151,
+   "date": "2026-12-18",
+   "start": "2026-12-18 16:26:58",
+   "name": "ROUVY - Gata Loops | India",
+   "type": "virtual_ride",
+   "distance_km": 22.97,
+   "duration_min": 44.4,
+   "avg_hr": 121.0,
+   "max_hr": 144.0,
+   "calories": 367.0,
+   "elev_gain_m": 178.0,
+   "avg_speed_kmh": 31.05,
+   "training_load": 60.5,
+   "avg_power": 144.0,
+   "max_power": 358.0,
+   "norm_power": 162.0,
+   "cadence": 64.0,
+   "te_aerobic": 3.1,
+   "te_anaerobic": 0.0,
+   "te_label": "AEROBIC_BASE"
+  },
+  {
+   "id": 25434882799,
+   "date": "2026-12-18",
+   "start": "2026-12-18 17:12:41",
+   "name": "ROUVY - Lake Pukaki | New Zealand",
+   "type": "virtual_ride",
+   "distance_km": 2.38,
+   "duration_min": 6.4,
+   "avg_hr": 114.0,
+   "max_hr": 123.0,
+   "calories": 34.0,
+   "elev_gain_m": 14.0,
+   "avg_speed_kmh": 22.43,
+   "training_load": 4.0,
+   "avg_power": 92.0,
+   "max_power": 208.0,
+   "norm_power": 99.0,
+   "cadence": 53.0,
+   "te_aerobic": 0.4,
+   "te_anaerobic": 0.0,
+   "te_label": "RECOVERY"
+  },
+  {
+   "id": 25434905532,
+   "date": "2026-12-18",
+   "start": "2026-12-18 16:22:39",
+   "name": "Indoor Cycling",
+   "type": "indoor_cycling",
+   "distance_km": 25.06,
+   "duration_min": 51.6,
+   "avg_hr": 119.0,
+   "max_hr": 145.0,
+   "calories": 497.0,
+   "elev_gain_m": null,
+   "avg_speed_kmh": 29.12,
+   "training_load": 56.1,
+   "avg_power": 136.0,
+   "max_power": 342.0,
+   "norm_power": 157.0,
+   "cadence": 62.0,
+   "te_aerobic": 3.0,
+   "te_anaerobic": 0.0,
+   "te_label": "AEROBIC_BASE"
   }
  ],
  "daily": [
@@ -8376,16 +8442,29 @@
   },
   {
    "date": "2026-12-18",
-   "steps": 142,
+   "steps": 3163,
    "step_goal": 4550,
-   "distance_km": 0.12,
-   "calories_total": 795.0,
+   "distance_km": 27.61,
+   "calories_total": 2682.0,
+   "calories_active": 484.0,
+   "resting_hr": 58,
+   "intensity_moderate": 15,
+   "intensity_vigorous": 0,
+   "floors": 4.0,
+   "avg_stress": 26
+  },
+  {
+   "date": "2026-12-19",
+   "steps": 117,
+   "step_goal": 4420,
+   "distance_km": 0.1,
+   "calories_total": 984.0,
    "calories_active": 2.0,
-   "resting_hr": null,
+   "resting_hr": 59,
    "intensity_moderate": 0,
    "intensity_vigorous": 0,
    "floors": 0.0,
-   "avg_stress": -1
+   "avg_stress": 16
   }
  ],
  "body": [
@@ -8410,5 +8489,5 @@
    "bone_kg": 4.45
   }
  ],
- "updated": "2026-12-18T09:28+00:00"
+ "updated": "2026-12-19T09:04+00:00"
 }
