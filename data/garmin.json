@@ -8500,6 +8500,19 @@
    "intensity_vigorous": 0,
    "floors": 3.0,
    "avg_stress": 23
+  },
+  {
+   "date": "2026-12-22",
+   "steps": 84,
+   "step_goal": 4530,
+   "distance_km": 0.07,
+   "calories_total": 803.0,
+   "calories_active": 1.0,
+   "resting_hr": null,
+   "intensity_moderate": 0,
+   "intensity_vigorous": 0,
+   "floors": 0.0,
+   "avg_stress": 58
   }
  ],
  "body": [
@@ -8524,5 +8537,5 @@
    "bone_kg": 4.45
   }
  ],
- "updated": "2026-12-21T10:26+00:00"
+ "updated": "2026-12-22T10:03+00:00"
 }
