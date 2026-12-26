@@ -3849,6 +3849,50 @@
    "te_aerobic": null,
    "te_anaerobic": null,
    "te_label": null
+  },
+  {
+   "id": 25503403819,
+   "date": "2026-12-25",
+   "start": "2026-12-25 17:46:06",
+   "name": "ROUVY - Hanle | India",
+   "type": "virtual_ride",
+   "distance_km": 27.99,
+   "duration_min": 59.7,
+   "avg_hr": 115.0,
+   "max_hr": 137.0,
+   "calories": 402.0,
+   "elev_gain_m": 212.0,
+   "avg_speed_kmh": 28.15,
+   "training_load": 50.9,
+   "avg_power": 118.0,
+   "max_power": 361.0,
+   "norm_power": 135.0,
+   "cadence": 60.0,
+   "te_aerobic": 2.8,
+   "te_anaerobic": 0.4,
+   "te_label": "AEROBIC_BASE"
+  },
+  {
+   "id": 25503464619,
+   "date": "2026-12-25",
+   "start": "2026-12-25 17:46:23",
+   "name": "Indoor Cycling",
+   "type": "indoor_cycling",
+   "distance_km": 26.98,
+   "duration_min": 59.4,
+   "avg_hr": 115.0,
+   "max_hr": 137.0,
+   "calories": 512.0,
+   "elev_gain_m": null,
+   "avg_speed_kmh": 27.23,
+   "training_load": 43.4,
+   "avg_power": 118.0,
+   "max_power": 359.0,
+   "norm_power": 135.0,
+   "cadence": 60.0,
+   "te_aerobic": 2.7,
+   "te_anaerobic": 0.0,
+   "te_label": "AEROBIC_BASE"
   }
  ],
  "daily": [
@@ -8573,16 +8617,29 @@
   },
   {
    "date": "2026-12-25",
-   "steps": 111,
+   "steps": 2802,
    "step_goal": 4420,
-   "distance_km": 0.09,
-   "calories_total": 944.0,
-   "calories_active": 1.0,
+   "distance_km": 30.33,
+   "calories_total": 2679.0,
+   "calories_active": 481.0,
+   "resting_hr": 61,
+   "intensity_moderate": 6,
+   "intensity_vigorous": 0,
+   "floors": 7.0,
+   "avg_stress": 27
+  },
+  {
+   "date": "2026-12-26",
+   "steps": 233,
+   "step_goal": 4100,
+   "distance_km": 0.19,
+   "calories_total": 900.0,
+   "calories_active": 8.0,
    "resting_hr": null,
    "intensity_moderate": 0,
    "intensity_vigorous": 0,
    "floors": 0.0,
-   "avg_stress": 64
+   "avg_stress": -1
   }
  ],
  "body": [
@@ -8607,5 +8664,5 @@
    "bone_kg": 4.45
   }
  ],
- "updated": "2026-12-25T10:21+00:00"
+ "updated": "2026-12-26T09:49+00:00"
 }
