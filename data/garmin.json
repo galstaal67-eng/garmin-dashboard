@@ -3937,6 +3937,50 @@
    "te_aerobic": 0.5,
    "te_anaerobic": 0.0,
    "te_label": "RECOVERY"
+  },
+  {
+   "id": 25544940237,
+   "date": "2026-12-29",
+   "start": "2026-12-29 16:42:25",
+   "name": "Indoor Cycling",
+   "type": "indoor_cycling",
+   "distance_km": 4.45,
+   "duration_min": 11.2,
+   "avg_hr": 111.0,
+   "max_hr": 129.0,
+   "calories": 119.0,
+   "elev_gain_m": null,
+   "avg_speed_kmh": 23.95,
+   "training_load": 20.6,
+   "avg_power": 153.0,
+   "max_power": 365.0,
+   "norm_power": 177.0,
+   "cadence": 58.0,
+   "te_aerobic": 2.0,
+   "te_anaerobic": 0.0,
+   "te_label": "RECOVERY"
+  },
+  {
+   "id": 25545323074,
+   "date": "2026-12-29",
+   "start": "2026-12-29 16:41:58",
+   "name": "ROUVY - Lago Aguirre Cerda to Villa Manihuales | Patagonia",
+   "type": "virtual_ride",
+   "distance_km": 20.84,
+   "duration_min": 40.4,
+   "avg_hr": 92.0,
+   "max_hr": 95.0,
+   "calories": 289.0,
+   "elev_gain_m": 123.0,
+   "avg_speed_kmh": 30.97,
+   "training_load": 36.6,
+   "avg_power": 138.0,
+   "max_power": 366.0,
+   "norm_power": 157.0,
+   "cadence": 62.0,
+   "te_aerobic": 2.5,
+   "te_anaerobic": 0.0,
+   "te_label": "AEROBIC_BASE"
   }
  ],
  "daily": [
@@ -8700,16 +8744,29 @@
   },
   {
    "date": "2026-12-29",
-   "steps": 116,
+   "steps": 2925,
    "step_goal": 4500,
-   "distance_km": 0.1,
-   "calories_total": 817.0,
-   "calories_active": 2.0,
+   "distance_km": 23.27,
+   "calories_total": 2495.0,
+   "calories_active": 297.0,
+   "resting_hr": 66,
+   "intensity_moderate": 0,
+   "intensity_vigorous": 0,
+   "floors": 8.0,
+   "avg_stress": 38
+  },
+  {
+   "date": "2026-12-30",
+   "steps": 62,
+   "step_goal": 4190,
+   "distance_km": 0.05,
+   "calories_total": 870.0,
+   "calories_active": 4.0,
    "resting_hr": null,
    "intensity_moderate": 0,
    "intensity_vigorous": 0,
    "floors": 0.0,
-   "avg_stress": 74
+   "avg_stress": 78
   }
  ],
  "body": [
@@ -8734,5 +8791,5 @@
    "bone_kg": 4.45
   }
  ],
- "updated": "2026-12-29T10:50+00:00"
+ "updated": "2026-12-30T10:38+00:00"
 }
